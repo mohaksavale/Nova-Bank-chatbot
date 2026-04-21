@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaBank AI — Your Always-On AI Banking Assistant</title>
+    <meta name="description" content="Check balances, transfer funds, raise disputes, and get instant answers to every banking query — securely, in plain language, 24/7." />
+    <meta name="author" content="NovaBank AI" />
+
+    <meta property="og:title" content="NovaBank AI — Your Always-On AI Banking Assistant" />
+    <meta property="og:description" content="Bank-grade conversational AI for balances, transfers, fraud alerts, and 24/7 support." />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+      intent="WELCOME"
+      chat-title="BankingBot"
+      agent-id="643c545d-1747-4150-802d-06b662135b79"
+      language-code="en">
+    </df-messenger> 
+
+  </body>
+</html>
